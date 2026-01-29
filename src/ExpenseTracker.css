@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f7f7f7;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Oxygen, Ubuntu, Cantarell,
+        "Helvetica Neue", Arial, sans-serif;
+    color: #222;
+    line-height: 1.5;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    gap: 30px;
+}
+
+header h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.p1,
+.p2 {
+    background: #fff;
+    width: 100%;
+    padding: 22px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+small {
+    font-size: 12px;
+    color: #777;
+}
+
+input {
+    width: 100%;
+    padding: 9px 10px;
+    margin: 8px 0 16px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+input:focus {
+    outline: none;
+    border-color: #6c63ff;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #574bff;
+}
+
+.balance {
+    text-align: center;
+}
+
+.balance h4 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #666;
+}
+
+.balance h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 6px 0;
+}
+
+.income-expense {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 22px 0;
+}
+
+.income-expense div {
+    width: 100%;
+    text-align: center;
+    padding: 14px;
+    background: #f4f4f4;
+    border-radius: 6px;
+}
+
+.money {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.money.plus {
+    color: #2e7d32;
+}
+
+.money.minus {
+    color: #c62828;
+}
